@@ -1,17 +1,19 @@
 Welcome to the Exemplo wiki!
 
-Requerimentos
+### Requerimentos
 
 * PostgresSQL 9
 * NodeJS
 
-Primeiros passos
+### Primeiros passos
 
-Apos realizar o clone, executar : mvnw install
+Apos realizar o clone, executar : 
 
-fazer uma copia do arquivo: 
+**mvnw install**
 
-**/src/main/resources/aplication.properties.padrao **
+depois, deve fazer uma copia do arquivo: 
+
+**/src/main/resources/aplication.properties.padrao**
 
 para
 
@@ -19,7 +21,7 @@ para
 
 Caso tenha uma configuração de banco diferente , deve ser feita no arquivo, pois nele eesta concentrada toda configuração do projeto.
 
-Executar
+### Executar
 
 O comando para executar é:
 
