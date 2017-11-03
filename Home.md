@@ -25,7 +25,7 @@ Caso tenha uma configuração de banco diferente , deve ser feita no arquivo, po
 
 O comando para executar é:
 
-mvnw spring-boot:run
+**mvnw spring-boot:run**
 
 
 
