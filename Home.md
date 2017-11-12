@@ -19,13 +19,13 @@ para
 
 **/src/main/resources/aplication.properties**
 
-Caso tenha uma configuração de banco diferente , deve ser feita no arquivo, pois nele eesta concentrada toda configuração do projeto.
+Caso tenha uma configuração de banco diferente , deve ser feita no arquivo, pois nele esta concentrada toda configuração do projeto.
 
 ### Executar
 
 O comando para executar é:
 
-**mvnw spring-boot:run**
+**mvnw spring-boot:run -lp Exemplo-web**
 
 
 
