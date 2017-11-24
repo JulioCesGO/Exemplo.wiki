@@ -1,31 +1,27 @@
-Welcome to the Exemplo wiki!
+Exemplo
+
+Projeto para Disciplina de Gestão de Configuração e Mudança de Software.
+
+**Composição**
+
+Spring Boot 
+Hibernate
+Sonar Scan
+Bootstrap
+Bower
+
 
 ### Requerimentos
 
-* PostgresSQL 9
 * NodeJS
-
-### Primeiros passos
-
-Apos realizar o clone, executar : 
-
-**mvnw install**
-
-depois, deve fazer uma copia do arquivo: 
-
-**/src/main/resources/aplication.properties.padrao**
-
-para
-
-**/src/main/resources/aplication.properties**
-
-Caso tenha uma configuração de banco diferente , deve ser feita no arquivo, pois nele esta concentrada toda configuração do projeto.
 
 ### Executar
 
-O comando para executar é:
+Apos realizar o clone, executar : 
 
 **mvnw spring-boot:run -lp Exemplo-web**
 
+### Mudar Banco de Dados
 
+Alterar arquivo aplications.proprieties em : /src/java/resources
 
