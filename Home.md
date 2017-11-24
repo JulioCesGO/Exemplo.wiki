@@ -4,11 +4,11 @@ Projeto para Disciplina de Gestão de Configuração e Mudança de Software.
 
 **Composição**
 
-Spring Boot 
-Hibernate
-Sonar Scan
-Bootstrap
-Bower
+* Spring Boot 
+* Hibernate
+* Sonar Scan
+* Bootstrap
+* Bower
 
 
 ### Requerimentos
@@ -23,5 +23,6 @@ Apos realizar o clone, executar :
 
 ### Mudar Banco de Dados
 
-Alterar arquivo aplications.proprieties em : /src/java/resources
+Alterar arquivo **aplications.proprerties** em : \Exemplo-web\src\main\resources
+
 
